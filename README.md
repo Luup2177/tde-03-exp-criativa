@@ -126,11 +126,11 @@ function submitForm() {
 
 ## Melhorias Futuras
 
-- [ ] Corrigir bug do `querySelector('select')` no `submitForm()`
-- [ ] Tornar o site responsivo para celular (media queries)
+- [x] Corrigir bug do `querySelector('select')` no `submitForm()`
+- [x] Tornar o site responsivo para celular (media queries)
 - [ ] Adicionar meta tags de SEO (descrição, Open Graph para redes sociais)
 - [ ] Substituir o `<button>` de envio por `<a>` para exibir o link no hover
-- [ ] Hospedar em serviço estático (GitHub Pages, Vercel ou Netlify)
+- [x] Hospedar em serviço estático (GitHub Pages, Vercel ou Netlify)
 - [ ] Adicionar favicon personalizado com o logo da marca
 - [ ] Criar versão em inglês ou espanhol para ampliar alcance
 ## Créditos
@@ -140,7 +140,6 @@ function submitForm() {
 **Cliente:** Biscoiteria UP — biscoitos artesanais decorados
 📍 Curitiba, Paraná — Brasil
 📸 [@biscoiteriaup](https://instagram.com/biscoiteriaup)
-📱 (41) 99114-8976
 
 ---
 
